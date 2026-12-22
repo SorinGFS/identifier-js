@@ -11,10 +11,13 @@
     "ipv4",
     "ipv6",
     "uuid",
+    "identifier",
     "parser",
     "validator",
     "RFC3986",
     "RFC3987",
+    "RFC8059",
+    "RFC9110",
     "RFC8141"
   ],
   "homepage": "https://github.com/SorinGFS/identifier-js#readme",
@@ -35,7 +38,7 @@
     "benchmark": "node ./#/public/benchmarks"
   },
   "dependencies": {
-    "url-templates": "^1.1.0"
+    "url-templates": "^1.1.2"
   },
   "engines": {
     "node": ">=24.0.0"
